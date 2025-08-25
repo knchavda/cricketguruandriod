@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "876832159246",
+    "project_id": "crickguru-fb340",
+    "storage_bucket": "crickguru-fb340.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876832159246:android:2b807c4caf795ea9746e5f",
+        "android_client_info": {
+          "package_name": "com.sports.crickguru"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "876832159246-gmrk33ehhrprlh0rfm99ks0dk3i0b00k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sports.crickguru",
+            "certificate_hash": "ed066d275d9f34b2383a578238cdca0afb6b124f"
+          }
+        },
+        {
+          "client_id": "876832159246-hjdlk1ck2b4l1jouvi5a4undr9oghfu2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sports.crickguru",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "876832159246-m7fk2msocs76aquhu91l73hphbm747fm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmNHaM3QbPWh3srgZxkw_3KCtFBe3YX1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "876832159246-m7fk2msocs76aquhu91l73hphbm747fm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
